@@ -2,11 +2,9 @@
   "name": "amer-karim-number-bases",
   "version": "1.0.0",
   "private": true,
-  "description": "Number base conversion, binary addition and two's complement, by Amer Karim",
+  "description": "Number bases by Amer Karim: a number read in any base from 2 to 36 and written back in another, exact whole-number arithmetic in the base you are working in, and the digits a number needs",
   "type": "commonjs",
-  "scripts": {
-    "test": "node --test"
-  },
+  "scripts": { "test": "node --test" },
   "license": "MIT",
   "author": "Amer Karim"
 }
